@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'youngSerif';
+    src: url('fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+    }
+
+@font-face {
+    font-family: 'variableFont';
+    src: url('fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype');
+    }
+
+img {
+    border-radius: 10px;
+}
+
+h1 {
+    font-family: 'youngSerif';
+    color: hsl(24, 5%, 18%);
+    margin-bottom: 0px;
+}
+
+#tituloTempo {
+    color: hsl(332, 51%, 32%);
+    font-family: 'variableFont';
+    padding: 20px;
+    border-radius: 10px;
+}
+
+p {
+    color: hsl(30, 10%, 34%);
+    font-family: 'variableFont';
+}
+
+body {
+    background-color: hsl(30, 54%, 90%);
+    margin: 50px;
+}
+
+.principal {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    padding: 30px;
+    width: 600px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+}
+
+.instrucoes {
+    background-color: hsl(330, 100%, 98%);
+}
